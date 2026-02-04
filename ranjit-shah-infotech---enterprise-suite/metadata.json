@@ -1,0 +1,8 @@
+{
+  "name": "Ranjit Shah Infotech - Enterprise Suite",
+  "description": "A high-end, full-stack React application for Ranjit Shah Infotech, featuring a premium startup UI, integrated ATS (Applicant Tracking System), HR management panel, and AI-powered candidate insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
